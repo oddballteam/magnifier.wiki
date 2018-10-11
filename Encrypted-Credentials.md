@@ -20,6 +20,6 @@ This can happen in one of two ways:
 
 
 #### Sources/References:
-[Rails 5.2 Credentials Cheat Sheet](https://blog.eq8.eu/til/rails-52-credentials-tricks.html)
-https://guides.rubyonrails.org/5_2_release_notes.html#credentials
-https://www.engineyard.com/blog/rails-encrypted-credentials-on-rails-5.2
+* [Rails 5.2 Credentials Cheat Sheet](https://blog.eq8.eu/til/rails-52-credentials-tricks.html)
+* [Rails 5.2 release notes](https://guides.rubyonrails.org/5_2_release_notes.html#credentials)
+* [Engine Yard - Encrypted Credentials on Rails 5.2](https://www.engineyard.com/blog/rails-encrypted-credentials-on-rails-5.2)
