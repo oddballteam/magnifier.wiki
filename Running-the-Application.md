@@ -18,7 +18,7 @@
 
 1.  You're done! View application at http://localhost:3000
 
-## Local installation
+## Local Installation
 
 ### Requirements:
 
