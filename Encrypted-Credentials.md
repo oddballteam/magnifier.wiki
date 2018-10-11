@@ -1,6 +1,6 @@
 ## Encrypted Credentials in Rails 5.2
 
-Rails 5.2 introduces [encrypted credentials](https://guides.rubyonrails.org/5_2_release_notes.html#credentials), which eventually will fully replace `config/secrets.yml`. This change affects the development & deployment processes.
+Rails 5.2 introduces [encrypted credentials](https://guides.rubyonrails.org/5_2_release_notes.html#credentials), which will eventually replace `config/secrets.yml`. This change affects the development & deployment processes.
 
 Some key differences between `secrets.yml` approach and Rails 5.2 credential management: 
 
