@@ -6,19 +6,34 @@
 
 ### Instructions
 
-1. Clone the repository:
+1.  Clone the repository:
+ `git clone git@github.com:oddballio/magnifier.git && cd magnifier`
 
-`git clone git@github.com:oddballio/magnifier.git && cd magnifier`
+1.  Run the containerized application
+  `docker-compose up`
 
-2. Run the containerized application
+1. Configure encrypted credentials master key
+  * Obtain key from developer
+  * Add to appropriate file/location
 
-`docker-compose up`
-
-3. You're done! View application at http://localhost:3000
+1.  You're done! View application at http://localhost:3000
 
 ## Local installation
 
 ### Requirements:
 
-- `ruby -v 2.5.1` or greater
+- `ruby -v 2.5.1` or greater (use a Ruby version manager like [RVM](https://rvm.io/rvm/install) or [rbenv](https://github.com/rbenv/rbenv) for great success :trophy:)
 - `psql -v 9.6` or greater
+
+### Instructions
+
+1.  Clone the repository:
+ `git clone git@github.com:oddballio/magnifier.git && cd magnifier`
+
+1.  Install the application and dependencies
+
+1. Configure encrypted credentials master key
+  * Obtain key from developer
+  * Add to appropriate file/location
+
+1.  You're done! View application at http://localhost:3000
