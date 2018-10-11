@@ -5,4 +5,4 @@
 
 ### Tools
 
-- **[GraphQL Voyager](https://apis.guru/graphql-voyager/)** - manipulate, visualize, and explore GraphQL schemas
+- [GraphQL Voyager](https://apis.guru/graphql-voyager/) - manipulate, visualize, and explore GraphQL schemas
