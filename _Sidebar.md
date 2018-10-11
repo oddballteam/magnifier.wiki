@@ -1,0 +1,1 @@
+[Running the Application](https://github.com/oddballio/magnifier/wiki/Running-the-App-Locally])
