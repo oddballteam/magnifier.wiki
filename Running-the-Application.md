@@ -13,8 +13,8 @@
   `docker-compose up`
 
 1. Configure encrypted credentials master key
-  * Obtain key from developer
-  * Add to appropriate file/location
+    * Obtain key from developer
+    * Add to appropriate file/location
 
 1.  You're done! View application at http://localhost:3000
 
@@ -34,7 +34,7 @@
 1.  Install the application and dependencies
 
 1. Configure encrypted credentials master key
-  * Obtain key from developer
-  * Add to appropriate file/location
+    * Obtain key from developer
+    * Add to appropriate file/location
 
 1.  You're done! View application at http://localhost:3000
