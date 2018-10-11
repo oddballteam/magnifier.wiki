@@ -11,8 +11,8 @@ The goal is to provide a tool to reveal the individual and team contributions th
 To learn new technologies through the development of a useful tool.  In this case, to learn and apply three different technologies:
 
 - [GraphQL](https://graphql.org/) 
-- React
-- Ruby on Rails
+- [React](https://reactjs.org/docs/getting-started.html)
+- [Ruby on Rails](https://api.rubyonrails.org/)
 
 Depending on the participant, some, but not all of these will be new technologies.
 
