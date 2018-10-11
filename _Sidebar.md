@@ -1,5 +1,5 @@
 # Contents
-[[Overview]]
+[Overview](https://github.com/oddballio/magnifier/wiki)
 
 [[Running the Application]]
 
