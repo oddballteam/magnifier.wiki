@@ -1,6 +1,6 @@
 ## Welcome to the **Magnifier** wiki!
 
-### Overview
+## Overview
 
 This project is intended to act as a replacement for Oddball's existing "Week In Review" process. 
 
@@ -22,7 +22,7 @@ For GraphQL specifically, the intent is to:
 - use the GraphQL query language to query the GraphQL server from a React client 
 
 
-### Contributing
+## Contributing
 
 Browse the pages in the sidebar to see information regarding application design, installation requirements and other FAQs. 
 
