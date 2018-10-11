@@ -6,7 +6,7 @@
 
 - `docker -v 18.0.6` or greater
 
-#### Instructions
+**Instructions**
 
 1.  Clone the repository:
  `git clone git@github.com:oddballio/magnifier.git && cd magnifier`
@@ -32,7 +32,7 @@
   * Use a Ruby version manager like [RVM](https://rvm.io/rvm/install) or [rbenv](https://github.com/rbenv/rbenv) for great success! :trophy:
 - `psql -v 9.6` or greater
 
-### Instructions
+**Instructions**
 
 1.  Clone the repository:
  `git clone git@github.com:oddballio/magnifier.git && cd magnifier`
