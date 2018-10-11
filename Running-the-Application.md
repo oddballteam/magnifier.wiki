@@ -22,7 +22,8 @@
 
 ### Requirements:
 
-- `ruby -v 2.5.1` or greater (use a Ruby version manager like [RVM](https://rvm.io/rvm/install) or [rbenv](https://github.com/rbenv/rbenv) for great success :trophy:)
+- `ruby -v 2.5.1` or greater 
+  * Use a Ruby version manager like [RVM](https://rvm.io/rvm/install) or [rbenv](https://github.com/rbenv/rbenv) for great success! :trophy:
 - `psql -v 9.6` or greater
 
 ### Instructions
